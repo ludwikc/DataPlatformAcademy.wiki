@@ -1,4 +1,4 @@
-_This is a working agenda for **DPA: Master Azure SQL PRO course_**
+_This is a working agenda for **DPA: Master Azure SQL PRO course**_
 
 ***
 
